@@ -1,3 +1,3 @@
-# Personal portfolio
+# Portfolio V3
 
-Preview with `php -S localhost:8000 -t docs` from repository root. Deploy main /docs via GitHub Pages. Four selected public projects, verified against routes or project documentation; clone/reference and uncertain authorship repositories excluded. Private projects not published. GitHub avatar is the public account avatar, not necessarily a personal photograph. No private contact details or workplace data. Review personal text before publishing. No build dependencies.
+Preview: `php -S localhost:8000 -t docs`. Twelve curated case studies. Private project descriptions are high-level; no private source, links, screenshots, credentials or internal records are published. Mobile is explicitly local early development, not a released APK. Image generation is not verified. Project artwork is typographic, not a screenshot. Replace only with approved, redacted screenshots later. SI Penjualan excluded pending evidence of functionality. No build dependencies. Review public copy before merge; browser smoke tests remain manual.
